@@ -28,4 +28,4 @@ HTML, CSS and JavaScript, with no libraries. All art is drawn in code.
 
 ## AI use
 
-I used Claude (an AI assistant) to brainstorm, plan the architecture and draft the starter files and this README.
+I used Claude (an AI assistant) to plan the architecture and draft the starter files and this README.
